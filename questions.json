@@ -594,5 +594,245 @@
       "covering"
     ],
     "explanation": "refuse + to 부정사"
+  },
+  {
+    "id": "MK-052",
+    "category": "전치사",
+    "question": "We would like to discuss the issue ___ the proposed fee.",
+    "answer": "regarding",
+    "options": [
+      "regarding",
+      "regarding on",
+      "regarding to"
+    ],
+    "explanation": "regarding 자체가 전치사이므로 on이나 to를 붙이지 않습니다."
+  },
+  {
+    "id": "MK-053",
+    "category": "전치사",
+    "question": "We cannot agree ___ the proposed fee.",
+    "answer": "to",
+    "options": [
+      "to",
+      "at",
+      "on to"
+    ],
+    "explanation": "agree to + 제안이나 조건: 제안을 수용하다."
+  },
+  {
+    "id": "MK-054",
+    "category": "전치사",
+    "question": "Thank you for your support ___ achieving our target.",
+    "answer": "in",
+    "options": [
+      "in",
+      "to",
+      "at"
+    ],
+    "explanation": "support in + 동명사: ~하는 데 대한 지원."
+  },
+  {
+    "id": "MK-055",
+    "category": "명사",
+    "question": "We need to find ___ best way to improve packing.",
+    "answer": "the",
+    "options": [
+      "the",
+      "a",
+      "an"
+    ],
+    "explanation": "최상급 best 앞에는 일반적으로 the를 사용합니다."
+  },
+  {
+    "id": "MK-056",
+    "category": "명사",
+    "question": "Let's have ___ discussion about the proposal.",
+    "answer": "a",
+    "options": [
+      "a",
+      "an",
+      "many"
+    ],
+    "explanation": "have a discussion: 논의하다."
+  },
+  {
+    "id": "MK-057",
+    "category": "명사",
+    "question": "___ supplier's quality team is reviewing the issue.",
+    "answer": "The",
+    "options": [
+      "The",
+      "An",
+      "Many"
+    ],
+    "explanation": "특정 협력업체의 팀을 가리킬 때 the를 사용합니다."
+  },
+  {
+    "id": "MK-058",
+    "category": "품사",
+    "question": "Increasing production capacity was ___.",
+    "answer": "challenging",
+    "options": [
+      "challenging",
+      "challenge",
+      "challengedly"
+    ],
+    "explanation": "challenging: 어려운, 도전적인."
+  },
+  {
+    "id": "MK-059",
+    "category": "품사",
+    "question": "If we ___ in increasing production, we can expand further.",
+    "answer": "succeed",
+    "options": [
+      "succeed",
+      "success",
+      "successful"
+    ],
+    "explanation": "succeed는 동사, success는 명사입니다."
+  },
+  {
+    "id": "MK-060",
+    "category": "명사",
+    "question": "We achieved the target within ___.",
+    "answer": "a short period of time",
+    "options": [
+      "a short period of time",
+      "short period time",
+      "a short period time"
+    ],
+    "explanation": "within a short period of time: 짧은 기간 내에."
+  },
+  {
+    "id": "MK-061",
+    "category": "실무",
+    "question": "We need to ___ production capacity from 6 to 10 units per week.",
+    "answer": "increase",
+    "options": [
+      "increase",
+      "rise",
+      "growth"
+    ],
+    "explanation": "increase production capacity: 생산능력을 확대하다."
+  },
+  {
+    "id": "MK-062",
+    "category": "실무",
+    "question": "Let's ___ the best solution together.",
+    "answer": "find",
+    "options": [
+      "find",
+      "find out about",
+      "look"
+    ],
+    "explanation": "find a solution: 해결책을 찾다."
+  },
+  {
+    "id": "MK-063",
+    "category": "실무",
+    "question": "We are under ___ financial pressure.",
+    "answer": "significant",
+    "options": [
+      "significant",
+      "significantly",
+      "significance"
+    ],
+    "explanation": "명사 financial pressure를 수식하는 형용사 significant."
+  },
+  {
+    "id": "MK-064",
+    "category": "실무",
+    "question": "We hope to reach a ___ acceptable agreement.",
+    "answer": "mutually",
+    "options": [
+      "mutually",
+      "mutual",
+      "mutuality"
+    ],
+    "explanation": "mutually acceptable agreement: 상호 수용 가능한 합의."
+  },
+  {
+    "id": "MK-065",
+    "category": "납기",
+    "question": "The delivery schedule may change. It is subject ___ change.",
+    "answer": "to",
+    "options": [
+      "to",
+      "for",
+      "with"
+    ],
+    "explanation": "subject to change: 변경될 수 있음."
+  },
+  {
+    "id": "MK-066",
+    "category": "납기",
+    "question": "What is the ETA ___ this shipment?",
+    "answer": "for",
+    "options": [
+      "for",
+      "at",
+      "into"
+    ],
+    "explanation": "ETA for a shipment: 해당 출하분의 도착 예정일."
+  },
+  {
+    "id": "MK-067",
+    "category": "동명사·to 부정사",
+    "question": "We need to find a way ___ the fastening method.",
+    "answer": "to improve",
+    "options": [
+      "to improve",
+      "to improving",
+      "improve"
+    ],
+    "explanation": "a way to improve: 개선할 방법."
+  },
+  {
+    "id": "MK-068",
+    "category": "실무",
+    "question": "Choose the natural expression: 개선 사항을 실행하다.",
+    "answer": "implement the improvements",
+    "options": [
+      "implement the improvements",
+      "implementation the improvements",
+      "improvements implement"
+    ],
+    "explanation": "implement는 개선 사항을 실행한다는 의미의 동사입니다."
+  },
+  {
+    "id": "MK-069",
+    "category": "실무",
+    "question": "We would like to ___ the supplier's support.",
+    "answer": "seek",
+    "options": [
+      "seek",
+      "search",
+      "look"
+    ],
+    "explanation": "seek support: 지원을 요청하다."
+  },
+  {
+    "id": "MK-070",
+    "category": "품사",
+    "question": "We aim to grow our business ___.",
+    "answer": "successfully",
+    "options": [
+      "successfully",
+      "success",
+      "successful"
+    ],
+    "explanation": "동사 grow를 수식하는 부사 successfully."
+  },
+  {
+    "id": "MK-071",
+    "category": "실무",
+    "question": "This will lay the foundation ___ further growth.",
+    "answer": "for",
+    "options": [
+      "for",
+      "at",
+      "into"
+    ],
+    "explanation": "lay the foundation for: ~을 위한 기반을 마련하다."
   }
 ]
