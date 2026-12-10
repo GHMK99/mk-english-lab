@@ -834,5 +834,629 @@
       "into"
     ],
     "explanation": "lay the foundation for: ~을 위한 기반을 마련하다."
+  },
+  {
+    "id": "MK-072",
+    "category": "전치사",
+    "question": "Sorry for the late response ___ your inquiry.",
+    "answer": "to",
+    "options": [
+      "to",
+      "for",
+      "at"
+    ],
+    "explanation": "response to an inquiry: 문의에 대한 회신."
+  },
+  {
+    "id": "MK-073",
+    "category": "전치사",
+    "question": "Thank you for sharing the information ___ us.",
+    "answer": "with",
+    "options": [
+      "with",
+      "to",
+      "at"
+    ],
+    "explanation": "share information with someone."
+  },
+  {
+    "id": "MK-074",
+    "category": "전치사",
+    "question": "Please proceed ___ the order creation.",
+    "answer": "with",
+    "options": [
+      "with",
+      "to with",
+      "at"
+    ],
+    "explanation": "proceed with: ~을 진행하다."
+  },
+  {
+    "id": "MK-075",
+    "category": "전치사",
+    "question": "Sorry for the inconvenience caused ___ the delay.",
+    "answer": "by",
+    "options": [
+      "by",
+      "at",
+      "of"
+    ],
+    "explanation": "caused by: ~에 의해 발생한."
+  },
+  {
+    "id": "MK-076",
+    "category": "전치사",
+    "question": "We apologize ___ the confusion.",
+    "answer": "for",
+    "options": [
+      "for",
+      "at",
+      "with"
+    ],
+    "explanation": "apologize for + 사유."
+  },
+  {
+    "id": "MK-077",
+    "category": "전치사",
+    "question": "We received a request ___ the supplier.",
+    "answer": "from",
+    "options": [
+      "from",
+      "by of",
+      "at"
+    ],
+    "explanation": "a request from: ~로부터 받은 요청."
+  },
+  {
+    "id": "MK-078",
+    "category": "수동태",
+    "question": "As requested ___ the supplier, please segregate the parts.",
+    "answer": "by",
+    "options": [
+      "by",
+      "of",
+      "at"
+    ],
+    "explanation": "as requested by: ~의 요청에 따라."
+  },
+  {
+    "id": "MK-079",
+    "category": "전치사",
+    "question": "We will contact you upon ___ of the goods.",
+    "answer": "receipt",
+    "options": [
+      "receipt",
+      "receive",
+      "received"
+    ],
+    "explanation": "upon receipt: 수령 즉시."
+  },
+  {
+    "id": "MK-080",
+    "category": "실무",
+    "question": "Please ___ defective parts before machining.",
+    "answer": "segregate",
+    "options": [
+      "segregate",
+      "segregation",
+      "segregated"
+    ],
+    "explanation": "segregate: 부적합품을 분리·격리하다."
+  },
+  {
+    "id": "MK-081",
+    "category": "실무",
+    "question": "Please identify the defective parts ___ return to the supplier.",
+    "answer": "for",
+    "options": [
+      "for",
+      "at",
+      "into"
+    ],
+    "explanation": "for return to: ~로 반송하기 위해."
+  },
+  {
+    "id": "MK-082",
+    "category": "실무",
+    "question": "Could you ___ the measurement data?",
+    "answer": "analyze",
+    "options": [
+      "analyze",
+      "analysis",
+      "analytical"
+    ],
+    "explanation": "analyze는 동사, analysis는 명사."
+  },
+  {
+    "id": "MK-083",
+    "category": "명사",
+    "question": "We will contact you when we have ___.",
+    "answer": "further information",
+    "options": [
+      "further information",
+      "a further information",
+      "further informations"
+    ],
+    "explanation": "information은 불가산명사."
+  },
+  {
+    "id": "MK-084",
+    "category": "실무",
+    "question": "Please check whether there is a ___ between the PO and invoice amounts.",
+    "answer": "discrepancy",
+    "options": [
+      "discrepancy",
+      "discrepant",
+      "discrepancies"
+    ],
+    "explanation": "discrepancy: 두 데이터 간 불일치."
+  },
+  {
+    "id": "MK-085",
+    "category": "실무",
+    "question": "Please ___ the figure to 610 units in the report.",
+    "answer": "revise",
+    "options": [
+      "revise",
+      "revision",
+      "revised"
+    ],
+    "explanation": "revise a figure: 수치를 수정하다."
+  },
+  {
+    "id": "MK-086",
+    "category": "실무",
+    "question": "We need to prepare a summary report ___ logistics costs.",
+    "answer": "on",
+    "options": [
+      "on",
+      "at",
+      "into"
+    ],
+    "explanation": "a report on: ~에 관한 보고서."
+  },
+  {
+    "id": "MK-087",
+    "category": "전치사",
+    "question": "Please get back to me when you are back ___ the office.",
+    "answer": "in",
+    "options": [
+      "in",
+      "on",
+      "into"
+    ],
+    "explanation": "back in the office: 사무실에 복귀한."
+  },
+  {
+    "id": "MK-088",
+    "category": "품사",
+    "question": "I have ___ installed the software.",
+    "answer": "successfully",
+    "options": [
+      "successfully",
+      "successful",
+      "success"
+    ],
+    "explanation": "successfully + 동사: 성공적으로."
+  },
+  {
+    "id": "MK-089",
+    "category": "동명사",
+    "question": "We succeeded ___ installing the software.",
+    "answer": "in",
+    "options": [
+      "in",
+      "at to",
+      "to"
+    ],
+    "explanation": "succeed in + 동명사."
+  },
+  {
+    "id": "MK-090",
+    "category": "실무",
+    "question": "Please refer to the updated delivery schedule ___.",
+    "answer": "below",
+    "options": [
+      "below",
+      "as below of",
+      "under of"
+    ],
+    "explanation": "명사 뒤 below: 아래에 제시된."
+  },
+  {
+    "id": "MK-091",
+    "category": "실무",
+    "question": "The parts are currently in transit ___ sea.",
+    "answer": "by",
+    "options": [
+      "by",
+      "on to",
+      "at"
+    ],
+    "explanation": "in transit by sea: 해상 운송 중."
+  },
+  {
+    "id": "MK-092",
+    "category": "품사",
+    "question": "We need to reduce ___ inventory.",
+    "answer": "excess",
+    "options": [
+      "excess",
+      "exceed",
+      "exceeds"
+    ],
+    "explanation": "excess inventory: 초과 재고."
+  },
+  {
+    "id": "MK-093",
+    "category": "실무",
+    "question": "We have adjusted the schedule to ___ target inventory levels.",
+    "answer": "achieve",
+    "options": [
+      "achieve",
+      "achievement",
+      "achieved"
+    ],
+    "explanation": "achieve target levels: 목표 수준을 달성하다."
+  },
+  {
+    "id": "MK-094",
+    "category": "실무",
+    "question": "Please review the information in the ___ file.",
+    "answer": "attached",
+    "options": [
+      "attached",
+      "attachment",
+      "attach"
+    ],
+    "explanation": "attached file: 첨부 파일."
+  },
+  {
+    "id": "MK-095",
+    "category": "실무",
+    "question": "Please ___ the arrival status in the system.",
+    "answer": "check",
+    "options": [
+      "check",
+      "checking",
+      "checked"
+    ],
+    "explanation": "check the arrival status: 입고·도착 상태 확인."
+  },
+  {
+    "id": "MK-096",
+    "category": "수동태",
+    "question": "The arrival status has not yet been ___ in the system.",
+    "answer": "reflected",
+    "options": [
+      "reflected",
+      "reflect",
+      "reflecting"
+    ],
+    "explanation": "be reflected in: ~에 반영되다."
+  },
+  {
+    "id": "MK-097",
+    "category": "실무",
+    "question": "Please arrange delivery ___ the parts arrive.",
+    "answer": "as soon as",
+    "options": [
+      "as soon as",
+      "as soon",
+      "as sooner as"
+    ],
+    "explanation": "as soon as + 절: ~하자마자."
+  },
+  {
+    "id": "MK-098",
+    "category": "시제",
+    "question": "We will update you when the shipment ___.",
+    "answer": "arrives",
+    "options": [
+      "arrives",
+      "will arrive",
+      "arriving"
+    ],
+    "explanation": "시간 부사절은 미래 의미라도 현재시제."
+  },
+  {
+    "id": "MK-099",
+    "category": "실무",
+    "question": "We need these parts to keep production ___.",
+    "answer": "running",
+    "options": [
+      "running",
+      "run",
+      "to running"
+    ],
+    "explanation": "keep production running: 생산을 지속하다."
+  },
+  {
+    "id": "MK-100",
+    "category": "전치사",
+    "question": "The shipment is expected to arrive ___ Oslo.",
+    "answer": "in",
+    "options": [
+      "in",
+      "on",
+      "into"
+    ],
+    "explanation": "도시 도착은 arrive in."
+  },
+  {
+    "id": "MK-101",
+    "category": "전치사",
+    "question": "We need to receive the parts ___ Friday. (금요일까지 입고 완료)",
+    "answer": "by",
+    "options": [
+      "by",
+      "until",
+      "since"
+    ],
+    "explanation": "by는 완료 기한, until은 지속 기간."
+  },
+  {
+    "id": "MK-102",
+    "category": "실무",
+    "question": "Thank you for arranging the meeting at short ___.",
+    "answer": "notice",
+    "options": [
+      "notice",
+      "notification of",
+      "noticed"
+    ],
+    "explanation": "at short notice: 촉박한 일정에도."
+  },
+  {
+    "id": "MK-103",
+    "category": "전치사",
+    "question": "Please take the lead time ___ account.",
+    "answer": "into",
+    "options": [
+      "into",
+      "on",
+      "at"
+    ],
+    "explanation": "take into account: 고려하다."
+  },
+  {
+    "id": "MK-104",
+    "category": "전치사",
+    "question": "Demand ___ machines is increasing.",
+    "answer": "for",
+    "options": [
+      "for",
+      "at",
+      "into"
+    ],
+    "explanation": "demand for: ~에 대한 수요."
+  },
+  {
+    "id": "MK-105",
+    "category": "실무",
+    "question": "It was a pleasure ___ with you.",
+    "answer": "speaking",
+    "options": [
+      "speaking",
+      "speak",
+      "spoke"
+    ],
+    "explanation": "It was a pleasure speaking with you: 대화해서 반가웠습니다."
+  },
+  {
+    "id": "MK-106",
+    "category": "실무",
+    "question": "We have 14 units ___ stock.",
+    "answer": "in",
+    "options": [
+      "in",
+      "at",
+      "into"
+    ],
+    "explanation": "in stock: 재고 보유 중."
+  },
+  {
+    "id": "MK-107",
+    "category": "실무",
+    "question": "Please update the serial ___ in the file.",
+    "answer": "numbers",
+    "options": [
+      "numbers",
+      "numbering of",
+      "numbered"
+    ],
+    "explanation": "여러 일련번호는 serial numbers."
+  },
+  {
+    "id": "MK-108",
+    "category": "실무",
+    "question": "Inventory is approaching the maximum ___.",
+    "answer": "limit",
+    "options": [
+      "limit",
+      "limited",
+      "limiting"
+    ],
+    "explanation": "approach the maximum limit: 최대 한도에 접근하다."
+  },
+  {
+    "id": "MK-109",
+    "category": "실무",
+    "question": "Please provide clear ___ and specific examples.",
+    "answer": "definitions",
+    "options": [
+      "definitions",
+      "define",
+      "defined"
+    ],
+    "explanation": "provide definitions: 정의를 제공하다."
+  },
+  {
+    "id": "MK-110",
+    "category": "실무",
+    "question": "We need to improve the dashboard's ___ in daily operations.",
+    "answer": "effectiveness",
+    "options": [
+      "effectiveness",
+      "effective",
+      "effectively"
+    ],
+    "explanation": "effectiveness: 효과성(명사)."
+  },
+  {
+    "id": "MK-111",
+    "category": "실무",
+    "question": "We will initiate the payment process upon receipt of the ___.",
+    "answer": "goods",
+    "options": [
+      "goods",
+      "good",
+      "goodness"
+    ],
+    "explanation": "goods: 상품·물품, 복수형으로 사용."
+  },
+  {
+    "id": "MK-112",
+    "category": "실무",
+    "question": "Please cross-check the figures ___ again.",
+    "answer": "once",
+    "options": [
+      "once",
+      "one",
+      "firstly"
+    ],
+    "explanation": "once again: 다시 한번."
+  },
+  {
+    "id": "MK-113",
+    "category": "실무",
+    "question": "Please arrange a meeting to ___ the shipment list.",
+    "answer": "review",
+    "options": [
+      "review",
+      "reviewing",
+      "reviewed"
+    ],
+    "explanation": "to review: 검토하기 위해."
+  },
+  {
+    "id": "MK-114",
+    "category": "실무",
+    "question": "We booked a ___ at the restaurant.",
+    "answer": "table",
+    "options": [
+      "table",
+      "restaurant of",
+      "booking of"
+    ],
+    "explanation": "book a table: 식당 좌석을 예약하다."
+  },
+  {
+    "id": "MK-115",
+    "category": "실무",
+    "question": "The reservation is ___ my name.",
+    "answer": "under",
+    "options": [
+      "under",
+      "with of",
+      "at"
+    ],
+    "explanation": "under my name: 내 이름으로 예약."
+  },
+  {
+    "id": "MK-116",
+    "category": "실무",
+    "question": "Please prepare the part and arrange ___.",
+    "answer": "delivery",
+    "options": [
+      "delivery",
+      "deliver",
+      "delivered"
+    ],
+    "explanation": "arrange delivery: 배송을 준비하다."
+  },
+  {
+    "id": "MK-117",
+    "category": "실무",
+    "question": "The project has not yet been fully ___.",
+    "answer": "defined",
+    "options": [
+      "defined",
+      "define",
+      "defining"
+    ],
+    "explanation": "fully defined: 충분히 정의·구체화된."
+  },
+  {
+    "id": "MK-118",
+    "category": "실무",
+    "question": "Please provide a separate ___ of the charges.",
+    "answer": "breakdown",
+    "options": [
+      "breakdown",
+      "break down",
+      "breaking"
+    ],
+    "explanation": "breakdown: 세부 내역(명사)."
+  },
+  {
+    "id": "MK-119",
+    "category": "실무",
+    "question": "We have secured additional ___ of the parts.",
+    "answer": "quantities",
+    "options": [
+      "quantities",
+      "quantity of",
+      "quantify"
+    ],
+    "explanation": "additional quantities: 추가 수량."
+  },
+  {
+    "id": "MK-120",
+    "category": "실무",
+    "question": "We are experiencing production line stoppages ___ to parts shortages.",
+    "answer": "due",
+    "options": [
+      "due",
+      "because of to",
+      "owing of"
+    ],
+    "explanation": "due to: ~로 인해."
+  },
+  {
+    "id": "MK-121",
+    "category": "실무",
+    "question": "Please arrange immediate transportation once the goods have been ___ by customs.",
+    "answer": "cleared",
+    "options": [
+      "cleared",
+      "clear",
+      "clearing"
+    ],
+    "explanation": "cleared by customs: 통관 완료된."
+  },
+  {
+    "id": "MK-122",
+    "category": "실무",
+    "question": "We would appreciate your prompt technical ___.",
+    "answer": "support",
+    "options": [
+      "support",
+      "supporting of",
+      "supported"
+    ],
+    "explanation": "technical support: 기술 지원."
+  },
+  {
+    "id": "MK-123",
+    "category": "실무",
+    "question": "Please provide the root cause analysis and containment ___.",
+    "answer": "actions",
+    "options": [
+      "actions",
+      "actioning",
+      "acted"
+    ],
+    "explanation": "containment actions: 유출·확산 방지 조치."
   }
 ]
