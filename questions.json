@@ -1678,5 +1678,335 @@
       "see"
     ],
     "explanation": "see가 만나다라는 뜻이면 진행형으로 예정된 약속을 표현할 수 있습니다."
+  },
+  {
+    "id": "MK-144",
+    "category": "Time & Conditional Clauses",
+    "question": "We will reply as soon as we ___ approval.",
+    "answer": "receive",
+    "options": [
+      "receive",
+      "will receive"
+    ],
+    "explanation": "as soon as 시간 부사절은 미래 의미에도 현재형을 사용합니다."
+  },
+  {
+    "id": "MK-145",
+    "category": "Time & Conditional Clauses",
+    "question": "Once the payment ___ confirmed, we will proceed.",
+    "answer": "is",
+    "options": [
+      "is",
+      "will be"
+    ],
+    "explanation": "once + 현재형 수동태."
+  },
+  {
+    "id": "MK-146",
+    "category": "Time & Conditional Clauses",
+    "question": "Please review the stock level before you ___ an order.",
+    "answer": "place",
+    "options": [
+      "place",
+      "will place"
+    ],
+    "explanation": "before 시간 부사절에는 현재형을 사용합니다."
+  },
+  {
+    "id": "MK-147",
+    "category": "Time & Conditional Clauses",
+    "question": "We will wait until the supplier ___ the delivery date.",
+    "answer": "confirms",
+    "options": [
+      "confirms",
+      "will confirm"
+    ],
+    "explanation": "until + 현재형."
+  },
+  {
+    "id": "MK-148",
+    "category": "Time & Conditional Clauses",
+    "question": "We will update the PO after we ___ the quotation.",
+    "answer": "receive",
+    "options": [
+      "receive",
+      "will receive"
+    ],
+    "explanation": "after + 현재형."
+  },
+  {
+    "id": "MK-149",
+    "category": "Time & Conditional Clauses",
+    "question": "I will call you when the parts ___.",
+    "answer": "arrive",
+    "options": [
+      "arrive",
+      "will arrive"
+    ],
+    "explanation": "when이 ~할 때라는 의미이면 시간 부사절입니다."
+  },
+  {
+    "id": "MK-150",
+    "category": "Time & Conditional Clauses",
+    "question": "We will monitor the stock while the team ___ the issue.",
+    "answer": "investigates",
+    "options": [
+      "investigates",
+      "will investigate"
+    ],
+    "explanation": "while 시간 부사절에는 현재형을 사용합니다."
+  },
+  {
+    "id": "MK-151",
+    "category": "Time & Conditional Clauses",
+    "question": "By the time the shipment ___, we will have prepared the warehouse.",
+    "answer": "arrives",
+    "options": [
+      "arrives",
+      "will arrive"
+    ],
+    "explanation": "by the time + 현재형."
+  },
+  {
+    "id": "MK-152",
+    "category": "Time & Conditional Clauses",
+    "question": "We will proceed once the inspection ___.",
+    "answer": "has been completed",
+    "options": [
+      "has been completed",
+      "will have been completed"
+    ],
+    "explanation": "현재완료 수동태로 완료를 강조할 수 있습니다."
+  },
+  {
+    "id": "MK-153",
+    "category": "Time & Conditional Clauses",
+    "question": "As soon as we ___ the review, we will send feedback.",
+    "answer": "have finished",
+    "options": [
+      "have finished",
+      "will have finished"
+    ],
+    "explanation": "시간 부사절의 현재완료형은 완료를 강조합니다."
+  },
+  {
+    "id": "MK-154",
+    "category": "Time & Conditional Clauses",
+    "question": "If the stock level ___ below 15 units, we will place an order.",
+    "answer": "drops",
+    "options": [
+      "drops",
+      "will drop"
+    ],
+    "explanation": "if 조건 부사절에는 일반적으로 현재형을 사용합니다."
+  },
+  {
+    "id": "MK-155",
+    "category": "Time & Conditional Clauses",
+    "question": "Unless the supplier ___ the issue, we will suspend orders.",
+    "answer": "resolves",
+    "options": [
+      "resolves",
+      "will resolve"
+    ],
+    "explanation": "unless + 현재형: ~하지 않는다면."
+  },
+  {
+    "id": "MK-156",
+    "category": "Time & Conditional Clauses",
+    "question": "We can accept the shipment provided that it ___ properly packed.",
+    "answer": "is",
+    "options": [
+      "is",
+      "will be"
+    ],
+    "explanation": "provided that은 조건을 나타냅니다."
+  },
+  {
+    "id": "MK-157",
+    "category": "Time & Conditional Clauses",
+    "question": "We will continue ordering as long as the supplier ___ our requirements.",
+    "answer": "meets",
+    "options": [
+      "meets",
+      "will meet"
+    ],
+    "explanation": "as long as + 현재형."
+  },
+  {
+    "id": "MK-158",
+    "category": "Time & Conditional Clauses",
+    "question": "Keep extra stock in case the shipment ___ delayed.",
+    "answer": "is",
+    "options": [
+      "is",
+      "will be"
+    ],
+    "explanation": "in case는 미래 상황에 대비한다는 의미이며 현재형을 사용합니다."
+  },
+  {
+    "id": "MK-159",
+    "category": "Time & Conditional Clauses",
+    "question": "If the invoice ___ approved by Friday, we will pay it next week.",
+    "answer": "is",
+    "options": [
+      "is",
+      "will be"
+    ],
+    "explanation": "조건 부사절의 현재형 수동태."
+  },
+  {
+    "id": "MK-160",
+    "category": "Time & Conditional Clauses",
+    "question": "Unless we ___ confirmation, we will not change the PO.",
+    "answer": "receive",
+    "options": [
+      "receive",
+      "will receive"
+    ],
+    "explanation": "unless 조건 부사절은 현재형을 사용합니다."
+  },
+  {
+    "id": "MK-161",
+    "category": "Time & Conditional Clauses",
+    "question": "If the supplier ___ the inspection by then, we can release the shipment.",
+    "answer": "has completed",
+    "options": [
+      "has completed",
+      "will have completed"
+    ],
+    "explanation": "조건 부사절에서 현재완료로 완료를 나타낼 수 있습니다."
+  },
+  {
+    "id": "MK-162",
+    "category": "Time & Conditional Clauses",
+    "question": "We will accept the offer provided that the price ___ unchanged.",
+    "answer": "remains",
+    "options": [
+      "remains",
+      "will remain"
+    ],
+    "explanation": "provided that + 현재형."
+  },
+  {
+    "id": "MK-163",
+    "category": "Time & Conditional Clauses",
+    "question": "If the parts ___ tomorrow, please notify the warehouse.",
+    "answer": "arrive",
+    "options": [
+      "arrive",
+      "will arrive"
+    ],
+    "explanation": "주절이 명령문이어도 미래 조건절은 현재형입니다."
+  },
+  {
+    "id": "MK-164",
+    "category": "Time & Conditional Clauses",
+    "question": "I don't know when the parts ___. (언제 도착할지)",
+    "answer": "will arrive",
+    "options": [
+      "will arrive",
+      "will be arrive"
+    ],
+    "explanation": "간접의문문인 명사절에서는 will + 동사원형이 가능합니다."
+  },
+  {
+    "id": "MK-165",
+    "category": "Time & Conditional Clauses",
+    "question": "Could you tell me when the supplier ___ the parts? (미래 납기 문의)",
+    "answer": "will deliver",
+    "options": [
+      "will deliver",
+      "will be deliver"
+    ],
+    "explanation": "명사절에서는 미래형을 사용할 수 있습니다."
+  },
+  {
+    "id": "MK-166",
+    "category": "Time & Conditional Clauses",
+    "question": "Please let me know when the parts arrive. (도착하면 알려주세요)에서 when절의 유형은?",
+    "answer": "시간 부사절",
+    "options": [
+      "시간 부사절",
+      "명사절"
+    ],
+    "explanation": "회신할 시점을 나타내는 시간 부사절입니다."
+  },
+  {
+    "id": "MK-167",
+    "category": "Time & Conditional Clauses",
+    "question": "Please let me know when the parts will arrive. (언제 도착할지 알려주세요)에서 when절의 유형은?",
+    "answer": "명사절",
+    "options": [
+      "명사절",
+      "시간 부사절"
+    ],
+    "explanation": "도착 예정 시점을 묻는 간접의문문입니다."
+  },
+  {
+    "id": "MK-168",
+    "category": "Time & Conditional Clauses",
+    "question": "I wonder if the supplier will accept our offer. 에서 if의 의미는?",
+    "answer": "~인지 아닌지",
+    "options": [
+      "~인지 아닌지",
+      "만약 ~한다면"
+    ],
+    "explanation": "wonder의 목적어인 명사절에서 if는 whether와 유사합니다."
+  },
+  {
+    "id": "MK-169",
+    "category": "Time & Conditional Clauses",
+    "question": "If the supplier accepts our offer, we will proceed. 에서 if절의 유형은?",
+    "answer": "조건 부사절",
+    "options": [
+      "조건 부사절",
+      "명사절"
+    ],
+    "explanation": "진행하기 위한 조건을 나타냅니다."
+  },
+  {
+    "id": "MK-170",
+    "category": "Time & Conditional Clauses",
+    "question": "Could you confirm whether the shipment ___ on time?",
+    "answer": "will arrive",
+    "options": [
+      "will arrive",
+      "will arrives"
+    ],
+    "explanation": "whether 명사절에서 will + 동사원형을 사용할 수 있습니다."
+  },
+  {
+    "id": "MK-171",
+    "category": "Time & Conditional Clauses",
+    "question": "We will proceed after the payment is confirmed. 에서 after절의 유형은?",
+    "answer": "시간 부사절",
+    "options": [
+      "시간 부사절",
+      "조건 부사절"
+    ],
+    "explanation": "지급 확인 이후라는 시간 관계를 나타냅니다."
+  },
+  {
+    "id": "MK-172",
+    "category": "Time & Conditional Clauses",
+    "question": "We will proceed provided that the payment is confirmed. 에서 provided that절의 유형은?",
+    "answer": "조건 부사절",
+    "options": [
+      "조건 부사절",
+      "명사절"
+    ],
+    "explanation": "지급 확인을 진행의 조건으로 제시합니다."
+  },
+  {
+    "id": "MK-173",
+    "category": "Time & Conditional Clauses",
+    "question": "Which sentence means '부품이 언제 도착할지 모르겠습니다'?",
+    "answer": "I don't know when the parts will arrive.",
+    "options": [
+      "I don't know when the parts will arrive.",
+      "I will reply when the parts arrive."
+    ],
+    "explanation": "첫 문장의 when절은 know의 목적어인 간접의문문입니다."
   }
 ]
