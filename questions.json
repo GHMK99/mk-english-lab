@@ -1458,5 +1458,225 @@
       "acted"
     ],
     "explanation": "containment actions: 유출·확산 방지 조치."
+  },
+  {
+    "id": "MK-124",
+    "category": "Stative Verbs",
+    "question": "This part ___ to the small parts category.",
+    "answer": "belongs",
+    "options": [
+      "belongs",
+      "is belonging"
+    ],
+    "explanation": "belong은 소속 상태를 나타내므로 일반적으로 진행형을 쓰지 않습니다."
+  },
+  {
+    "id": "MK-125",
+    "category": "Stative Verbs",
+    "question": "I thought the equipment ___ to the supplier.",
+    "answer": "belonged",
+    "options": [
+      "belonged",
+      "was belonging"
+    ],
+    "explanation": "과거의 소유 관계는 belonged로 표현합니다."
+  },
+  {
+    "id": "MK-126",
+    "category": "Stative Verbs",
+    "question": "I ___ your concern.",
+    "answer": "understand",
+    "options": [
+      "understand",
+      "am understanding"
+    ],
+    "explanation": "understand는 이해 상태를 나타냅니다."
+  },
+  {
+    "id": "MK-127",
+    "category": "Stative Verbs",
+    "question": "We ___ additional safety stock.",
+    "answer": "need",
+    "options": [
+      "need",
+      "are needing"
+    ],
+    "explanation": "need는 필요 상태를 나타냅니다."
+  },
+  {
+    "id": "MK-128",
+    "category": "Stative Verbs",
+    "question": "The assembly ___ of five components.",
+    "answer": "consists",
+    "options": [
+      "consists",
+      "is consisting"
+    ],
+    "explanation": "consist of는 구성 상태를 나타냅니다."
+  },
+  {
+    "id": "MK-129",
+    "category": "Stative Verbs",
+    "question": "The supplier ___ the production equipment.",
+    "answer": "owns",
+    "options": [
+      "owns",
+      "is owning"
+    ],
+    "explanation": "own은 소유 상태를 나타냅니다."
+  },
+  {
+    "id": "MK-130",
+    "category": "Stative Verbs",
+    "question": "The container ___ 20 units.",
+    "answer": "contains",
+    "options": [
+      "contains",
+      "is containing"
+    ],
+    "explanation": "contain은 포함 상태를 나타냅니다."
+  },
+  {
+    "id": "MK-131",
+    "category": "Stative Verbs",
+    "question": "I ___ the supplier's contact details.",
+    "answer": "know",
+    "options": [
+      "know",
+      "am knowing"
+    ],
+    "explanation": "know는 지식 상태를 나타냅니다."
+  },
+  {
+    "id": "MK-132",
+    "category": "Stative Verbs",
+    "question": "We ___ the original delivery date.",
+    "answer": "remember",
+    "options": [
+      "remember",
+      "are remembering"
+    ],
+    "explanation": "remember는 여기서 기억 상태를 나타냅니다."
+  },
+  {
+    "id": "MK-133",
+    "category": "Stative Verbs",
+    "question": "I ___ that the proposal is reasonable.",
+    "answer": "believe",
+    "options": [
+      "believe",
+      "am believing"
+    ],
+    "explanation": "believe는 믿음이나 판단을 나타냅니다."
+  },
+  {
+    "id": "MK-134",
+    "category": "Stative Verbs",
+    "question": "We ___ the lower-cost option.",
+    "answer": "prefer",
+    "options": [
+      "prefer",
+      "are preferring"
+    ],
+    "explanation": "prefer는 선호 상태를 나타냅니다."
+  },
+  {
+    "id": "MK-135",
+    "category": "Stative Verbs",
+    "question": "The new component ___ the original design.",
+    "answer": "resembles",
+    "options": [
+      "resembles",
+      "is resembling"
+    ],
+    "explanation": "resemble은 유사한 상태를 나타냅니다."
+  },
+  {
+    "id": "MK-136",
+    "category": "Stative Verbs",
+    "question": "The proposal ___ reasonable.",
+    "answer": "seems",
+    "options": [
+      "seems",
+      "is seeming"
+    ],
+    "explanation": "seem은 외관이나 인상을 나타냅니다."
+  },
+  {
+    "id": "MK-137",
+    "category": "Stative Verbs",
+    "question": "We ___ to reduce inventory.",
+    "answer": "want",
+    "options": [
+      "want",
+      "are wanting"
+    ],
+    "explanation": "want는 욕구를 나타내며 일반적으로 단순형을 사용합니다."
+  },
+  {
+    "id": "MK-138",
+    "category": "Stative Verbs",
+    "question": "I ___ it is correct. (의견을 표현)",
+    "answer": "think",
+    "options": [
+      "think",
+      "am thinking"
+    ],
+    "explanation": "think가 의견을 나타낼 때는 상태동사입니다."
+  },
+  {
+    "id": "MK-139",
+    "category": "Stative Verbs",
+    "question": "We ___ about reducing the MOQ right now. (현재 검토 중)",
+    "answer": "are thinking",
+    "options": [
+      "are thinking",
+      "think"
+    ],
+    "explanation": "think about이 현재 진행 중인 고민을 나타낼 때 진행형을 사용할 수 있습니다."
+  },
+  {
+    "id": "MK-140",
+    "category": "Stative Verbs",
+    "question": "I ___ a question about the invoice. (질문이 있다)",
+    "answer": "have",
+    "options": [
+      "have",
+      "am having"
+    ],
+    "explanation": "have가 소유나 보유를 나타낼 때는 상태동사입니다."
+  },
+  {
+    "id": "MK-141",
+    "category": "Stative Verbs",
+    "question": "We ___ a meeting with the supplier right now. (회의 진행 중)",
+    "answer": "are having",
+    "options": [
+      "are having",
+      "have"
+    ],
+    "explanation": "have a meeting은 활동을 나타내므로 진행형이 가능합니다."
+  },
+  {
+    "id": "MK-142",
+    "category": "Stative Verbs",
+    "question": "I ___ your point. (이해한다)",
+    "answer": "see",
+    "options": [
+      "see",
+      "am seeing"
+    ],
+    "explanation": "see가 이해한다는 뜻이면 상태동사입니다."
+  },
+  {
+    "id": "MK-143",
+    "category": "Stative Verbs",
+    "question": "I ___ the supplier tomorrow. (예정된 만남)",
+    "answer": "am seeing",
+    "options": [
+      "am seeing",
+      "see"
+    ],
+    "explanation": "see가 만나다라는 뜻이면 진행형으로 예정된 약속을 표현할 수 있습니다."
   }
 ]
