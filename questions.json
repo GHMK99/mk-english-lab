@@ -1,0 +1,422 @@
+[
+  {
+    "id": "MK-001",
+    "category": "전치사",
+    "question": "Please reply ___ me.",
+    "answer": "to",
+    "options": [
+      "to",
+      "with",
+      "at"
+    ],
+    "explanation": "reply to + 사람"
+  },
+  {
+    "id": "MK-002",
+    "category": "전치사",
+    "question": "Explain the situation ___ me.",
+    "answer": "to",
+    "options": [
+      "to",
+      "for",
+      "with"
+    ],
+    "explanation": "explain A to B"
+  },
+  {
+    "id": "MK-003",
+    "category": "전치사",
+    "question": "Inform the supplier ___ the change.",
+    "answer": "of",
+    "options": [
+      "of",
+      "to",
+      "at"
+    ],
+    "explanation": "inform A of B"
+  },
+  {
+    "id": "MK-004",
+    "category": "전치사",
+    "question": "A discussion ___ the fee.",
+    "answer": "regarding",
+    "options": [
+      "regarding",
+      "regarding on",
+      "regarding to"
+    ],
+    "explanation": "regarding 자체가 전치사"
+  },
+  {
+    "id": "MK-005",
+    "category": "동명사",
+    "question": "I suggest ___ the quantity.",
+    "answer": "reducing",
+    "options": [
+      "reducing",
+      "to reduce",
+      "reduce"
+    ],
+    "explanation": "suggest + -ing"
+  },
+  {
+    "id": "MK-006",
+    "category": "동명사",
+    "question": "Is there any possibility ___ the parts?",
+    "answer": "of receiving",
+    "options": [
+      "of receiving",
+      "of receive",
+      "to receiving"
+    ],
+    "explanation": "possibility of + -ing"
+  },
+  {
+    "id": "MK-007",
+    "category": "동명사",
+    "question": "I look forward to ___ from you.",
+    "answer": "hearing",
+    "options": [
+      "hearing",
+      "hear",
+      "heard"
+    ],
+    "explanation": "to는 전치사"
+  },
+  {
+    "id": "MK-008",
+    "category": "동명사",
+    "question": "Are you interested ___ new products?",
+    "answer": "in exploring",
+    "options": [
+      "in exploring",
+      "with exploring",
+      "on explore"
+    ],
+    "explanation": "interested in + -ing"
+  },
+  {
+    "id": "MK-009",
+    "category": "명사",
+    "question": "There ___ two items.",
+    "answer": "are",
+    "options": [
+      "are",
+      "is",
+      "has"
+    ],
+    "explanation": "복수 주어"
+  },
+  {
+    "id": "MK-010",
+    "category": "명사",
+    "question": "Here ___ the payment schedule.",
+    "answer": "is",
+    "options": [
+      "is",
+      "are",
+      "have"
+    ],
+    "explanation": "단수 주어"
+  },
+  {
+    "id": "MK-011",
+    "category": "명사",
+    "question": "Please provide ___.",
+    "answer": "additional data",
+    "options": [
+      "additional data",
+      "an additional data",
+      "an information"
+    ],
+    "explanation": "data는 일반적으로 불가산"
+  },
+  {
+    "id": "MK-012",
+    "category": "명사",
+    "question": "One of the ___ has replied.",
+    "answer": "companies",
+    "options": [
+      "companies",
+      "company",
+      "company's"
+    ],
+    "explanation": "one of + 복수명사"
+  },
+  {
+    "id": "MK-013",
+    "category": "명사",
+    "question": "We need ___ for storage.",
+    "answer": "additional space",
+    "options": [
+      "additional space",
+      "an additional space",
+      "many space"
+    ],
+    "explanation": "공간은 일반적으로 불가산"
+  },
+  {
+    "id": "MK-014",
+    "category": "수동태",
+    "question": "The parts can ___ tomorrow.",
+    "answer": "be delivered",
+    "options": [
+      "be delivered",
+      "delivery",
+      "be delivery"
+    ],
+    "explanation": "can be + 과거분사"
+  },
+  {
+    "id": "MK-015",
+    "category": "수동태",
+    "question": "The order has ___.",
+    "answer": "been approved",
+    "options": [
+      "been approved",
+      "be approved",
+      "been approve"
+    ],
+    "explanation": "현재완료 수동태"
+  },
+  {
+    "id": "MK-016",
+    "category": "수동태",
+    "question": "Delivery cannot ___.",
+    "answer": "be guaranteed",
+    "options": [
+      "be guaranteed",
+      "be guarantee",
+      "guaranteed"
+    ],
+    "explanation": "조동사 수동태"
+  },
+  {
+    "id": "MK-017",
+    "category": "품사",
+    "question": "Store the items outside ___.",
+    "answer": "temporarily",
+    "options": [
+      "temporarily",
+      "temporary",
+      "temporaries"
+    ],
+    "explanation": "부사로 동사 수식"
+  },
+  {
+    "id": "MK-018",
+    "category": "품사",
+    "question": "The ___ quantities.",
+    "answer": "remaining",
+    "options": [
+      "remaining",
+      "remained",
+      "remain"
+    ],
+    "explanation": "remaining: 남아 있는"
+  },
+  {
+    "id": "MK-019",
+    "category": "품사",
+    "question": "A ___ cost breakdown.",
+    "answer": "detailed",
+    "options": [
+      "detailed",
+      "detail",
+      "in detail"
+    ],
+    "explanation": "형용사로 명사 수식"
+  },
+  {
+    "id": "MK-020",
+    "category": "품사",
+    "question": "___ safety stock to 15 units.",
+    "answer": "Set",
+    "options": [
+      "Set",
+      "Setup",
+      "Setted"
+    ],
+    "explanation": "명령문은 동사원형"
+  },
+  {
+    "id": "MK-021",
+    "category": "시제",
+    "question": "I expect it ___ a few more days.",
+    "answer": "will take",
+    "options": [
+      "will take",
+      "will takes",
+      "taking"
+    ],
+    "explanation": "미래 예상"
+  },
+  {
+    "id": "MK-022",
+    "category": "시제",
+    "question": "I thought it ___ to this category.",
+    "answer": "belonged",
+    "options": [
+      "belonged",
+      "was belonging",
+      "was belong"
+    ],
+    "explanation": "belong은 상태동사"
+  },
+  {
+    "id": "MK-023",
+    "category": "시제",
+    "question": "Once approval ___, we will reply.",
+    "answer": "is complete",
+    "options": [
+      "is complete",
+      "will be complete",
+      "completing"
+    ],
+    "explanation": "시간 부사절 현재형"
+  },
+  {
+    "id": "MK-024",
+    "category": "납기",
+    "question": "Confirm ___ Friday. (금요일까지)",
+    "answer": "by",
+    "options": [
+      "by",
+      "on",
+      "from"
+    ],
+    "explanation": "by: 완료 기한"
+  },
+  {
+    "id": "MK-025",
+    "category": "납기",
+    "question": "From January ___ March.",
+    "answer": "to",
+    "options": [
+      "to",
+      "and",
+      "at"
+    ],
+    "explanation": "from A to B"
+  },
+  {
+    "id": "MK-026",
+    "category": "납기",
+    "question": "Include the part ___ Thursday's shipment.",
+    "answer": "in",
+    "options": [
+      "in",
+      "at",
+      "to"
+    ],
+    "explanation": "include A in B"
+  },
+  {
+    "id": "MK-027",
+    "category": "실무",
+    "question": "Please take ___.",
+    "answer": "appropriate action",
+    "options": [
+      "appropriate action",
+      "a proper action",
+      "an action properly"
+    ],
+    "explanation": "take appropriate action"
+  },
+  {
+    "id": "MK-028",
+    "category": "실무",
+    "question": "We hope to ___ an agreement.",
+    "answer": "reach",
+    "options": [
+      "reach",
+      "take",
+      "arrive"
+    ],
+    "explanation": "reach an agreement"
+  },
+  {
+    "id": "MK-029",
+    "category": "실무",
+    "question": "We will ___ after approval.",
+    "answer": "get back to you",
+    "options": [
+      "get back to you",
+      "get you back",
+      "reply you back"
+    ],
+    "explanation": "get back to you"
+  },
+  {
+    "id": "MK-030",
+    "category": "실무",
+    "question": "공급 리스크 품목",
+    "answer": "items with potential supply risks",
+    "options": [
+      "items with potential supply risks",
+      "dangerous items",
+      "risked items"
+    ],
+    "explanation": "공급 위험을 명시"
+  },
+  {
+    "id": "MK-031",
+    "category": "실무",
+    "question": "Our ___ customers.",
+    "answer": "loyal",
+    "options": [
+      "loyal",
+      "royal",
+      "loyally"
+    ],
+    "explanation": "loyal: 충성스러운"
+  },
+  {
+    "id": "MK-032",
+    "category": "실무",
+    "question": "The arrival date is ___.",
+    "answer": "subject to change",
+    "options": [
+      "subject to change",
+      "subject for changing",
+      "subject of change"
+    ],
+    "explanation": "be subject to change"
+  },
+  {
+    "id": "MK-033",
+    "category": "실무",
+    "question": "The invoices are ___.",
+    "answer": "pending internal approval",
+    "options": [
+      "pending internal approval",
+      "under approve",
+      "in approve"
+    ],
+    "explanation": "승인 대기 중"
+  },
+  {
+    "id": "MK-034",
+    "category": "실무",
+    "question": "Encourage him to ___.",
+    "answer": "focus on his recovery",
+    "options": [
+      "focus on his recovery",
+      "build on his health condition",
+      "recover his condition up"
+    ],
+    "explanation": "회복에 집중하다"
+  },
+  {
+    "id": "MK-035",
+    "category": "실무",
+    "question": "Please provide ___.",
+    "answer": "a detailed cost breakdown",
+    "options": [
+      "a detailed cost breakdown",
+      "a detail cost break",
+      "costs in detailed"
+    ],
+    "explanation": "상세 비용 내역"
+  }
+]
