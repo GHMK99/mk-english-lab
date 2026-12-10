@@ -418,5 +418,181 @@
       "costs in detailed"
     ],
     "explanation": "상세 비용 내역"
+  },
+  {
+    "id": "MK-036",
+    "category": "동명사·to 부정사",
+    "question": "I suggest ___ the order quantity.",
+    "answer": "reducing",
+    "options": [
+      "reducing",
+      "to reduce"
+    ],
+    "explanation": "suggest + 동명사"
+  },
+  {
+    "id": "MK-037",
+    "category": "동명사·to 부정사",
+    "question": "We decided ___ the supplier.",
+    "answer": "to contact",
+    "options": [
+      "to contact",
+      "contacting"
+    ],
+    "explanation": "decide + to 부정사"
+  },
+  {
+    "id": "MK-038",
+    "category": "동명사·to 부정사",
+    "question": "We are considering ___ the delivery schedule.",
+    "answer": "changing",
+    "options": [
+      "changing",
+      "to change"
+    ],
+    "explanation": "consider + 동명사"
+  },
+  {
+    "id": "MK-039",
+    "category": "동명사·to 부정사",
+    "question": "We agreed ___ the additional cost.",
+    "answer": "to cover",
+    "options": [
+      "to cover",
+      "covering"
+    ],
+    "explanation": "agree + to 부정사"
+  },
+  {
+    "id": "MK-040",
+    "category": "동명사·to 부정사",
+    "question": "I recommend ___ the safety stock level.",
+    "answer": "reviewing",
+    "options": [
+      "reviewing",
+      "to review"
+    ],
+    "explanation": "recommend + 동명사"
+  },
+  {
+    "id": "MK-041",
+    "category": "동명사·to 부정사",
+    "question": "We want ___ the inventory level.",
+    "answer": "to reduce",
+    "options": [
+      "to reduce",
+      "reducing"
+    ],
+    "explanation": "want + to 부정사"
+  },
+  {
+    "id": "MK-042",
+    "category": "동명사·to 부정사",
+    "question": "We plan ___ production next year.",
+    "answer": "to increase",
+    "options": [
+      "to increase",
+      "increasing"
+    ],
+    "explanation": "plan + to 부정사"
+  },
+  {
+    "id": "MK-043",
+    "category": "동명사·to 부정사",
+    "question": "We hope ___ an agreement soon.",
+    "answer": "to reach",
+    "options": [
+      "to reach",
+      "reaching"
+    ],
+    "explanation": "hope + to 부정사"
+  },
+  {
+    "id": "MK-044",
+    "category": "동명사·to 부정사",
+    "question": "Please avoid ___ duplicate orders.",
+    "answer": "placing",
+    "options": [
+      "placing",
+      "to place"
+    ],
+    "explanation": "avoid + 동명사"
+  },
+  {
+    "id": "MK-045",
+    "category": "동명사·to 부정사",
+    "question": "We finished ___ the invoices.",
+    "answer": "reviewing",
+    "options": [
+      "reviewing",
+      "to review"
+    ],
+    "explanation": "finish + 동명사"
+  },
+  {
+    "id": "MK-046",
+    "category": "동명사·to 부정사",
+    "question": "Please keep ___ the delivery status.",
+    "answer": "monitoring",
+    "options": [
+      "monitoring",
+      "to monitor"
+    ],
+    "explanation": "keep + 동명사"
+  },
+  {
+    "id": "MK-047",
+    "category": "동명사·to 부정사",
+    "question": "We enjoy ___ with international teams.",
+    "answer": "working",
+    "options": [
+      "working",
+      "to work"
+    ],
+    "explanation": "enjoy + 동명사"
+  },
+  {
+    "id": "MK-048",
+    "category": "동명사·to 부정사",
+    "question": "We postponed ___ the supplier.",
+    "answer": "visiting",
+    "options": [
+      "visiting",
+      "to visit"
+    ],
+    "explanation": "postpone + 동명사"
+  },
+  {
+    "id": "MK-049",
+    "category": "동명사·to 부정사",
+    "question": "We expect ___ the parts tomorrow.",
+    "answer": "to receive",
+    "options": [
+      "to receive",
+      "receiving"
+    ],
+    "explanation": "expect + to 부정사"
+  },
+  {
+    "id": "MK-050",
+    "category": "동명사·to 부정사",
+    "question": "The supplier promised ___ the issue.",
+    "answer": "to resolve",
+    "options": [
+      "to resolve",
+      "resolving"
+    ],
+    "explanation": "promise + to 부정사"
+  },
+  {
+    "id": "MK-051",
+    "category": "동명사·to 부정사",
+    "question": "The supplier refused ___ the cost.",
+    "answer": "to cover",
+    "options": [
+      "to cover",
+      "covering"
+    ],
+    "explanation": "refuse + to 부정사"
   }
 ]
